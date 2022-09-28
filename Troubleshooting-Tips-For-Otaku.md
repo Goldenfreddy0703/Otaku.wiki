@@ -1,4 +1,4 @@
-## If Metadata/Scrapping is not working, do these fixes. 
+## If Metadata/Scrapping/Features is not working, do these fixes. 
 Open the addon and head to tools on the very bottom. 
 - Clear Cache
 - Clear Local Torrent Cache
