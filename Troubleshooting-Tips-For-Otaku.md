@@ -19,4 +19,5 @@ Incase you guys are having issues with the Watchlist, authorize them again by lo
 ![image](https://user-images.githubusercontent.com/62456796/166987851-a153cc6e-34eb-488d-978a-051325414e89.png)
 
 Verizon blocks torrent sites like [Nyaa.si](https://nyaa.si/) and [Mangadex](https://mangadex.org/).
+
 Luckily we have Gogo embeds to satisfy your anime needs.  
