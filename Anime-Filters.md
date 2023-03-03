@@ -1,5 +1,5 @@
 ## If you are filtering specific Anime, do these fixes
-Open the addon settings and go to the general catagory. 
+Open the addon settings and go to the general category. 
 - Filter Subs and Dubs: Filters the Anime if you prefer Sub, Dub, or Both
 - Set Content Format: Sets the Format of the Anime. (Example: Movies, TV Shows, Ova, Ona, Etc.)
 - Set Country Of Origin: Set the Country of what anime you would like to see.  (Example: Japan, China, Taiwan, Etc.)
