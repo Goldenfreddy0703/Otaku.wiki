@@ -4,5 +4,5 @@
 Verizon blocks torrent sites like [Nyaa.si](https://nyaa.si/) and [Mangadex](https://mangadex.org/)
 Luckily we have Gogo embeds and a Nyaa Alt Provider to satisfy your anime needs.  
 
-## If you have a bad ISP that is blocking Nyaa then enable Nyaa Alt in the Provider Settings. 
-![Nyaa Alt](https://user-images.githubusercontent.com/62456796/216790744-711e9042-f0f1-425f-b84b-3ea07c0801b1.png)
+## If you have a bad ISP that is blocking Nyaa then disable Nyaa and enable Nyaa Alt in the Provider Settings. 
+![Nyaa Alt](https://user-images.githubusercontent.com/62456796/224506106-d1f3397a-20d7-42bf-b91c-7e3dcdd23e8b.png)
