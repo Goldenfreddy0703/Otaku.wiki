@@ -12,6 +12,10 @@ Detailed installation instructions can be found on the [Installation & Updates](
 
 Instructions for updating the addon are available on the [Installation & Updates](Installation-&-Updates) page.
 
+### How do I configure Otaku for Subs or Dubs
+
+You can configure your content, playback, and sorting by going to the addon settings or you can go to the tools menu and go to the choose sorting menu where we have presets for sub and dub users.
+
 ### How do I configure my watchlists?
 
 You can configure your watchlists by going to the addon settings and selecting the watchlist service you want to use (AniList, MyAnimeList, Kitsu, Simkl).
